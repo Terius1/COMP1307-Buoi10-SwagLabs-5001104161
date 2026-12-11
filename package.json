@@ -1,0 +1,16 @@
+{
+  "name": "comp1307-buoi10-swaglabs-5001104161",
+  "version": "1.0.0",
+  "description": "COMP1307 Buoi 10 - Smoke test tu dong Swag Labs voi Playwright (TypeScript, POM)",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:problem": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
